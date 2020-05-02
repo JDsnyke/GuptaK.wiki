@@ -1,1 +1,1 @@
-Made with ❤️ by [JDsnyke](https://github.com/JDsnyke) | ©️ 2019 
+Made with ❤️ by [JDsnyke](https://github.com/JDsnyke) | ©️ 2020
